@@ -17,7 +17,7 @@
     "id": "background-ui",
     "repo": "MaxMeiRose/ccgui-plugin-background-ui",
     "name": "背景和 UI 优化",
-    "description": "应用背景、12 套主题配色、幕布、时间线、页签、聚焦光晕、滚动条等界面外观优化;内置 Wallhaven / UPX8 在线壁纸图库,支持搜索、分页、预览、设为背景与历史管理;图片经本机 node 分片下载。能力提取自 Guardian-J 的上游插件（完整来源见 README）。",
+    "description": "调节文字对比度时，可实时预览侧栏、文件名和说明文字，点击保存后才应用到整个界面。提供 12 套主题配色，可自定义背景和阅读遮罩，调整幕布、时间线、页签、聚焦光晕和滚动条。内置 Wallhaven 和 UPX8 壁纸图库，可搜索、预览、设为背景或从历史记录切换壁纸；Wallhaven 支持分页。图片由本机 Node.js 分片下载。能力提取自 Guardian-J 的上游插件（完整来源见 README）。",
     "author": "Mermenglin"
   },
   {
