@@ -1,0 +1,14 @@
+{
+  "id": "sidebar-cascade",
+  "repo": "a-zou666/ccgui-plugin-sidebar-cascade",
+  "tier": "declarative",
+  "version": "0.1.0",
+  "updatedAt": "2026-12-11T10:20:15Z",
+  "minAppVersion": "1.2.9",
+  "permissions": [],
+  "sha256": {
+    "manifest.json": "13685dea315499430263a557d159b805e026002f94097dbfdcf9c7657af50660",
+    "styles.css": "9ec0e0b55e38323c3ddf41dad4e039cffdae435072208abea468bb8ab588fb8e"
+  },
+  "screenshots": ["docs/sidebar-cascade-v129.png"]
+}
