@@ -224,6 +224,13 @@
     "author": "mai-ming"
   },
   {
+    "id": "session-file-review",
+    "repo": "Guardian-J/ccgui-plugin-session-file-review",
+    "name": "会话改动审查",
+    "description": "按会话逐次记录 AI 改动过的文件：右侧面板按工作区/会话归档，点击文件名弹窗查看每一次编辑的 diff 与新内容预览；只记录，不暂存、不回滚。",
+    "author": "Guardian-J"
+  },
+  {
     "id": "session-notes",
     "repo": "wszbest68-gif/ccgui-plugin-session-notes",
     "name": "会话便签",
