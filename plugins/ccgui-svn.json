@@ -2,7 +2,7 @@
   "id": "ccgui-svn",
   "repo": "sheldon0112/plugin-svn",
   "tier": "js",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "minAppVersion": "1.2.4",
   "sdkVersion": "^0.3",
   "permissions": [
@@ -14,8 +14,8 @@
     "i18n"
   ],
   "sha256": {
-    "main.js": "9cde771ee1d2c0f07bc8b5d165cf76e2546e523649e8103a97deddf85071ec47",
-    "manifest.json": "0b347d8d7428ac2a241d32424ef5750a3f22f0a14877c359fa795732986bda60"
+    "main.js": "50797186fcbf0f9f80c6ae25611907185782279fb267aa2dbb2126f00ea1f64e",
+    "manifest.json": "7d4a808f0da22065f9ca05facd0117f66374b1188edb8c03c832dd4e3f06d36b"
   },
-  "updatedAt": "2026-11-22T14:55:35Z"
+  "updatedAt": "2026-12-12T15:20:52Z"
 }
