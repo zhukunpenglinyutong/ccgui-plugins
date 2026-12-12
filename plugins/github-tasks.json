@@ -2,16 +2,17 @@
   "id": "github-tasks",
   "repo": "zhukunpenglinyutong/ccgui-plugin-git-tasks",
   "tier": "js",
-  "version": "0.3.2",
-  "updatedAt": "2026-11-18T13:34:48Z",
-  "minAppVersion": "1.1.8",
-  "sdkVersion": ">=0.3.22",
+  "version": "0.5.0",
+  "updatedAt": "2026-12-12T01:52:12Z",
+  "minAppVersion": "1.2.8",
+  "sdkVersion": ">=0.3.28",
   "permissions": [
     "ui:center-tab",
     "ui:sidebar-entry",
     "ui:settings-section",
     "ui:command",
     "ui:worktree-badge",
+    "mcp:tool",
     "storage",
     "host:workspace",
     "host:worktree",
@@ -23,9 +24,9 @@
     "exec:cmd"
   ],
   "sha256": {
-    "manifest.json": "645a6af6a2fb0944b8a2f73e421d056d7e9eb3fcf9cb95680b26acd2e45f0f7f",
-    "main.js": "a1975e1c31c0b01b3a4ea21838c9535a774c2a18c500211ee8c3d0bd55f38f46",
-    "styles.css": "5f28ed2661bcd254788a841eaf49a53cc35c4f6ff22fe5f34e32acf04b8395c6"
+    "manifest.json": "9d521bda9f163b02493b7ab820e73a81629a423c3e0862d2fedd812b6b15997a",
+    "main.js": "8203f5382837a377ce7a6867d022079ff5cbf9447e0efc493c53777b6d141c78",
+    "styles.css": "de47b9a8c94d1777d1e859ece0c7826a91382b9da3f6639e2035aae5fc2fbf74"
   },
   "icon": "docs/icon.png",
   "screenshots": [
