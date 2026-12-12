@@ -3,6 +3,12 @@
 规范全文见 desktop-cc-gui 仓库 `docs/plugin-development-guide.zh-CN.md`。
 本文件只记录规范的演进；每次规范变更（新权限、新字段、规则收紧）在此追加一段。
 
+## v0.6 — 2026-12（SDK 0.3.28 权限：mcp:tool）
+
+- 基座权限同步宿主 SDK 0.3.28 的 `packages/plugin-sdk/spec/permissions.json`（40 → 41 项）：新增 `mcp:tool`（经 `ctx.mcp.registerTool` 向本机「设置 › MCP 服务」开放工具，用户开着 MCP 服务时，连上的外部应用能列出并调用，对外名为 `<pluginId>__<key>`）。
+- 权限-代码比对补上 `mcp.registerTool` 调用点；否则会被误判成「声明了但没用到」，调用了却没声明也拦不住。
+- 用 `mcp:tool` 的插件必须声明 `minAppVersion` ≥ 1.2.8：索引只做登记与产物核查，版本门禁仍由客户端按 manifest 执行。
+
 ## v0.5 — 2026-10（SDK 0.3.23 权限：usage.read / limits.read / ui:file-link-menu）
 
 - 基座权限同步宿主 SDK 0.3.23 的 `packages/plugin-sdk/spec/permissions.json`（37 → 40 项）：新增 `usage.read`（读取宿主计算的用量聚合、触发增量刷新 / 重新扫描 / 价格表更新）、`limits.read`（读取 Claude / Codex 订阅限额）与 `ui:file-link-menu`（文件链接右键菜单项）。

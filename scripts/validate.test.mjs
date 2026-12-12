@@ -18,7 +18,7 @@ const knownPermissions = [
   "ui:panel-tab", "ui:status-bar", "ui:overlay", "ui:command", "ui:markdown",
   "ui:page", "ui:timeline-row", "ui:workspace-menu", "ui:session-menu",
   "ui:file-link-menu", "ui:sidebar-entry", "ui:center-tab", "ui:worktree-badge",
-  "ui:conversation-mode", "agent", "theme",
+  "ui:conversation-mode", "mcp:tool", "agent", "theme",
   "i18n", "events", "network:none", "composer:draft", "host:session",
   "host:workspace", "host:workspace:remote", "host:worktree", "host:window",
   "host:models", "usage.read", "limits.read", "session.lifecycle.read", "runtime.events.read",
@@ -378,6 +378,7 @@ test("permission comparison detects host namespaces through their real methods",
     [`x.agent.start({})`, "agent"],
     [`x.worktrees.create({})`, "host:worktree"],
     [`x.ui.registerWorktreeBadges({})`, "ui:worktree-badge"],
+    [`x.mcp.registerTool({})`, "mcp:tool"],
     [`x.composer.setDraft("")`, "composer:draft"],
   ];
   for (const [source, permission] of calls) {

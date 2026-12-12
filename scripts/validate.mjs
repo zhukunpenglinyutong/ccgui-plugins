@@ -16,7 +16,7 @@
  *   附加：--report <path>（Markdown 审核报告） --result <path>（机器可读结果）
  *
  * 权限白名单镜像 desktop-cc-gui packages/plugin-sdk/spec/permissions.json
- * （单一事实源，SDK 0.3.23）；宿主升级白名单时此处必须同步。
+ * （单一事实源，SDK 0.3.28）；宿主升级白名单时此处必须同步。
  */
 import { readFileSync, readdirSync, existsSync, writeFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
@@ -35,7 +35,7 @@ const FEATURED_MAX_ROWS = 8;
 const FEATURED_KEYS = new Set(["id", "tagline", "note", "image"]);
 
 // ---------------------------------------------------------------------------
-// 权限白名单（镜像 plugin-sdk/spec/permissions.json，SDK 0.3.22；勿在此独断修改）
+// 权限白名单（镜像 plugin-sdk/spec/permissions.json，SDK 0.3.28；勿在此独断修改）
 // ---------------------------------------------------------------------------
 const KNOWN_PERMISSIONS = new Set([
   "storage",
@@ -56,6 +56,7 @@ const KNOWN_PERMISSIONS = new Set([
   "ui:center-tab",
   "ui:worktree-badge",
   "ui:conversation-mode",
+  "mcp:tool",
   "agent",
   "theme",
   "i18n",
@@ -300,6 +301,7 @@ const CTX_PERMISSION_MAP = [
   { api: "ui.registerFileLinkMenuItem", re: /\.ui\.registerFileLinkMenuItem\s*\(/, requires: "ui:file-link-menu" },
   { api: "ui.registerOverlay", re: /\.ui\.registerOverlay\s*\(/, requires: "ui:overlay" },
   { api: "ui.registerConversationMode", re: /\.ui\.registerConversationMode\s*\(/, requires: "ui:conversation-mode" },
+  { api: "mcp.registerTool", re: /\.mcp\.registerTool\s*\(/, requires: "mcp:tool" },
   // 通用名字的 namespace（models / sessions / window / storage / events …）必须
   // 连同 SDK 真实方法名一起匹配：裸 `.models.` 会打到 API 响应里的数据字段
   // （实测 `d.models.map`、`k.models.length`）、内部 Map（`this.sessions.get`）
