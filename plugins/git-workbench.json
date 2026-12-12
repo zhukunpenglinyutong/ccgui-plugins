@@ -2,11 +2,13 @@
   "id": "git-workbench",
   "repo": "Guardian-J/ccgui-plugin-git-workbench",
   "tier": "js",
-  "version": "0.2.29",
-  "updatedAt": "2026-11-18T08:21:30Z",
+  "version": "0.3.0",
+  "updatedAt": "2026-12-11T10:20:55Z",
   "sdkVersion": "^0.3.23",
   "permissions": [
     "storage",
+    "events",
+    "composer:draft",
     "plugin.storage",
     "theme",
     "workspace.metadata.read",
@@ -24,7 +26,7 @@
     "network:none"
   ],
   "sha256": {
-    "manifest.json": "d1702efd90e9ff2c3ad17c92bee90c2307cd2f326cfb6026584a3a80bb058093",
-    "main.js": "d822c6d0adc634491b68e4a1652ac5b82a2022fc926011b0296f6b0e354dd022"
+    "manifest.json": "11bbfcf96e5c7d16e87280037eb0f2029cef5bb92b3c1505a93478db34ce0dcc",
+    "main.js": "9b2fdcb61d1570bff8906b915f261fe69162bee1b3a0595f74ae2dd5b6ad10e6"
   }
 }
