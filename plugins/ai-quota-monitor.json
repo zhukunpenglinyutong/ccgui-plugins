@@ -2,8 +2,8 @@
   "id": "ai-quota-monitor",
   "repo": "libo-zhou/ccgui-plugin-ai-quota-monitor",
   "tier": "js",
-  "version": "0.7.4",
-  "updatedAt": "2026-11-30T13:17:08Z",
+  "version": "0.7.5",
+  "updatedAt": "2026-12-14T08:52:43Z",
   "minAppVersion": "1.2.1",
   "sdkVersion": "^0.3.25",
   "permissions": [
@@ -26,9 +26,9 @@
     "limits.read"
   ],
   "sha256": {
-    "manifest.json": "88a213f7243e84197e2d1efebb26caadbb7e8f0fd8a78f2999034180ccfea136",
-    "main.js": "5dcc7743c2c03c5c3e989fd114da6c66b906f523249733845d8ee3a01364f810",
-    "usage-scanner.cjs": "355cf55a503c69a03600de0dba3ee7b1c1a654841067d30b5cf6865abf6cf1fb",
+    "manifest.json": "1d04ed06c6bb507e9425745f81c140b77bd3463a639a5744e626d3d3f432be21",
+    "main.js": "26f3f1ec2bb18d726440e376c2b0f49a6ef26c86a7f2b43089c6c674e907a419",
+    "usage-scanner.cjs": "76cf1bf5fe66bf0ee76f5f5052c500e2a29c936d36a2e5e7c622e3c2d80a99a3",
     "styles.css": "d1810ca2304ef7064d1327fe97f0a19cefccf96b939007aa50f4800e05441321"
   },
   "screenshots": [
