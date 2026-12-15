@@ -2,7 +2,7 @@
   "id": "model-switcher",
   "repo": "Guardian-J/ccgui-plugin-model-switcher",
   "tier": "js",
-  "version": "1.1.4",
+  "version": "1.2.1",
   "minAppVersion": "1.0.5",
   "sdkVersion": "^0.3.11",
   "permissions": [
@@ -29,7 +29,7 @@
     "network:localhost:1-65535"
   ],
   "sha256": {
-    "main.js": "ffaaea29aa94fbc40422a452498019fb133cbd2440ac1bd7024de1a8df7655f2",
-    "manifest.json": "6c992c7efadc6f5c63d24b446b81532b0557ec3eae4795d9362b08a1b7802113"
+    "main.js": "8823d47625931417b7b39e2bc148a219c2d42dde43e296da8c858b4b2ad380c6",
+    "manifest.json": "523e5dbdc8a5e4f308cbadabe87a389d6dc68e32cf03c0d7acc004cc81320330"
   }
 }
