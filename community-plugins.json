@@ -285,5 +285,12 @@
     "name": "WSL 管理器",
     "description": "WSL 发行版管理器:本机诊断与设默认、引擎探针、远程宿主(密码/key)、WSL 工作区登记、发行版内文件面板,claude/codex/omp 会话列表与历史回放。",
     "author": "chenxiangning"
+  },
+  {
+    "id": "zhihu-moyu",
+    "repo": "GeoHoong/ccgui-plugin-zhihu-moyu",
+    "name": "带薪知乎",
+    "description": "右下角「工作笔记」悬浮球，刷知乎推荐、读全文、看评论回复与表情图片；支持 Cookie 账号推荐与匿名回落，非官方。",
+    "author": "GeoHoong"
   }
 ]
