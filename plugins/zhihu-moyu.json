@@ -2,7 +2,7 @@
   "id": "zhihu-moyu",
   "repo": "GeoHoong/ccgui-plugin-zhihu-moyu",
   "tier": "js",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.3.0",
   "sdkVersion": ">=0.3.6",
   "permissions": [
@@ -15,9 +15,9 @@
     "network:www.zhihu.com"
   ],
   "sha256": {
-    "main.js": "96cd6a4b3931cb1a3074242f12c97e71124c5fd1e0fb918db529a2c69d75762e",
-    "manifest.json": "a0d82dea4ceb921e33be57e082a5589517c44cb404f5632ffbfaa6003bc79a3c",
-    "styles.css": "d91b970910f03319398b5a0d195307020c67128e2a6527ea022657e106f1b7c0"
+    "main.js": "64464913043e9b1c514d85de1e5f90be2e0c3c88d5bcb3e9022c0765540182e7",
+    "manifest.json": "8e253dfb74c1ccb3548e0f85b3f88b6fc7beabba5567318a2cad8a0a4d5d5abc",
+    "styles.css": "2b50b2cdad90f7ba8dd0fd62e5a0e40c41e5eff1c6557f94ba8b8554c2001881"
   },
   "icon": "docs/icon.png",
   "screenshots": [
@@ -25,5 +25,5 @@
     "docs/screenshot-2.png",
     "docs/screenshot-3.png"
   ],
-  "updatedAt": "2026-12-17T03:15:33Z"
+  "updatedAt": "2026-12-17T03:36:30Z"
 }
