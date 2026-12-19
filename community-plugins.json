@@ -290,7 +290,7 @@
     "id": "yc-md-community",
     "repo": "lijinhai255/ccgui-plugin-yc-md-editor",
     "name": "YC Markdown 编辑器",
-    "description": "在插件笔记目录中编辑 Markdown，支持悬浮目录、保存冲突检测、选区只读 AI 改写、发送到输入框和会话预览。",
+    "description": "在插件笔记目录中编辑 Markdown，支持悬浮目录、代码高亮、Mermaid 图表预览、保存冲突检测和选区 AI 改写。",
     "author": "lijinhai255"
   }
 ]
