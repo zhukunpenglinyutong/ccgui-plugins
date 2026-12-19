@@ -1,0 +1,18 @@
+{
+  "id": "session-file-review",
+  "repo": "Guardian-J/ccgui-plugin-session-file-review",
+  "tier": "js",
+  "version": "0.1.1",
+  "sdkVersion": ">=0.3.27",
+  "permissions": [
+    "ui:panel-tab",
+    "runtime.events.read",
+    "events",
+    "storage",
+    "theme"
+  ],
+  "sha256": {
+    "main.js": "c18f2f42a8047ebd740be652bb7c2051c9ed1d768b69c92ca886f16a91e5a61a",
+    "manifest.json": "a3cc9d89644832937ac59d633efa667d5e18e1eb88be57894ee09aa7a717a46e"
+  }
+}
