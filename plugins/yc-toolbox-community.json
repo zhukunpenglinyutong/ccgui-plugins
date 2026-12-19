@@ -1,0 +1,21 @@
+{
+  "id": "yc-toolbox-community",
+  "repo": "lijinhai255/ccgui-plugin-yc-toolbox",
+  "tier": "js",
+  "version": "0.2.1",
+  "minAppVersion": "1.3.1",
+  "sdkVersion": "^0.3.29",
+  "permissions": [
+    "ui:sidebar-entry",
+    "ui:center-tab",
+    "ui:command",
+    "plugin.storage",
+    "exec:lark-cli",
+    "exec:yc-toolbox"
+  ],
+  "sha256": {
+    "main.js": "62ceda1bfbca3238f891ef6967b6e895f078a8a854631a2bd7932093d63ccf8e",
+    "manifest.json": "3b7b083c284c3a0d06da4cd76f18392e154158efbd27dc1092abb32dfef75886",
+    "styles.css": "6bc78f4c501b94b9a198c2b66ce1d3c56ff0b9c4af464dfd2bf412d047c1d888"
+  }
+}
