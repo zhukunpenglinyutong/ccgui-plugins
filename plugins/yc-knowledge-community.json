@@ -1,0 +1,23 @@
+{
+  "id": "yc-knowledge-community",
+  "repo": "lijinhai255/ccgui-plugin-yc-knowledge",
+  "tier": "js",
+  "version": "0.1.0",
+  "minAppVersion": "1.3.1",
+  "sdkVersion": "^0.3.29",
+  "permissions": [
+    "ui:panel-tab",
+    "ui:composer-status",
+    "plugin.storage",
+    "storage",
+    "workspace.metadata.read",
+    "events",
+    "prompt.contribute.internal",
+    "composer:draft"
+  ],
+  "sha256": {
+    "main.js": "63c927b70fcad91b8f010ae4453a2c47235ed4740633ee216818f28b0df46262",
+    "manifest.json": "4d7b433b40ba017d66805dc975242a9ce7379d1b1efcb9daf523d8e348866ecb",
+    "styles.css": "d0dc704200c300a2bb40f0746a78a75dc3359e6807d2fec6a8427c6fa369aa53"
+  }
+}
