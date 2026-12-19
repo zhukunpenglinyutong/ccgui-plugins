@@ -285,5 +285,12 @@
     "name": "WSL 管理器",
     "description": "WSL 发行版管理器:本机诊断与设默认、引擎探针、远程宿主(密码/key)、WSL 工作区登记、发行版内文件面板,claude/codex/omp 会话列表与历史回放。",
     "author": "chenxiangning"
+  },
+  {
+    "id": "yc-knowledge-community",
+    "repo": "lijinhai255/ccgui-plugin-yc-knowledge",
+    "name": "知识库",
+    "description": "按项目管理 Markdown 笔记、待办和计划，搜索文件并按会话选择模型上下文。",
+    "author": "lijinhai255"
   }
 ]
