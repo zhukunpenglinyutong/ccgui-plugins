@@ -238,6 +238,13 @@
     "author": "zsw118-sw"
   },
   {
+    "id": "sidebar-cascade",
+    "repo": "a-zou666/ccgui-plugin-sidebar-cascade",
+    "name": "侧栏层叠卡片 / Sidebar Cascade",
+    "description": "为工作区会话添加卡片边框、选中与焦点标记，以及轻量展开动效。 / Session cards with selection, focus and subtle disclosure motion.",
+    "author": "a-zou666"
+  },
+  {
     "id": "slash-palette",
     "repo": "renhao-wan/ccgui-plugin-slash-palette",
     "name": "Claude 斜杠命令",
