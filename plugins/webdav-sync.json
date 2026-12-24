@@ -2,8 +2,8 @@
   "id": "webdav-sync",
   "repo": "z7cyc7z/ccgui-plugin-webdav-sync",
   "tier": "js",
-  "version": "0.1.0",
-  "updatedAt": "2026-12-24T10:10:36Z",
+  "version": "0.2.0",
+  "updatedAt": "2026-12-24T10:23:42Z",
   "minAppVersion": "1.1.1",
   "sdkVersion": ">=0.3.16",
   "permissions": [
@@ -25,8 +25,8 @@
     "network:localhost"
   ],
   "sha256": {
-    "main.js": "a53a9627449f1c32417722be8572b1b3f9f7dd2b4f1fecda80ae27a9cd0bc1cf",
-    "manifest.json": "fd8fbdfdd66f6ca0b301980bb0064883df2aaa977549b48d51d90498466aeedc"
+    "main.js": "ea62e00952f51146efceb025c766bc739a4302cba4d157d60d475417d723c8a9",
+    "manifest.json": "d5e61f86d499263e5d79e07979da4db3210b2a8a87abb3e66280dcc27c3d4f18"
   },
   "icon": "docs/icon.svg"
 }
