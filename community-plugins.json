@@ -273,6 +273,13 @@
     "author": "zhukunpenglinyutong"
   },
   {
+    "id": "webdav-sync",
+    "repo": "z7cyc7z/ccgui-plugin-webdav-sync",
+    "name": "WebDAV 云同步",
+    "description": "通过 WebDAV 在多台电脑间同步提示词片段库与工作区清单：云端按片段合并、冲突保留较新版本；内置坚果云等常见 WebDAV 主机授权，支持接入自建服务器。",
+    "author": "z7cyc7z"
+  },
+  {
     "id": "window-model-assistant",
     "repo": "wszbest68-gif/ccgui-plugin-window-model-assistant",
     "name": "窗口与模型助手",

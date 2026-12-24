@@ -1,0 +1,32 @@
+{
+  "id": "webdav-sync",
+  "repo": "z7cyc7z/ccgui-plugin-webdav-sync",
+  "tier": "js",
+  "version": "0.1.0",
+  "updatedAt": "2026-12-24T10:10:36Z",
+  "minAppVersion": "1.1.1",
+  "sdkVersion": ">=0.3.16",
+  "permissions": [
+    "storage",
+    "theme",
+    "composer:draft",
+    "host:workspace",
+    "ui:settings-section",
+    "ui:center-tab",
+    "ui:sidebar-entry",
+    "ui:status-bar",
+    "ui:command",
+    "network:dav.jianguoyun.com",
+    "network:webdav.teracloud.jp",
+    "network:webdav.pcloud.com",
+    "network:dav.box.com",
+    "network:app.koofr.net",
+    "network:127.0.0.1",
+    "network:localhost"
+  ],
+  "sha256": {
+    "main.js": "a53a9627449f1c32417722be8572b1b3f9f7dd2b4f1fecda80ae27a9cd0bc1cf",
+    "manifest.json": "fd8fbdfdd66f6ca0b301980bb0064883df2aaa977549b48d51d90498466aeedc"
+  },
+  "icon": "docs/icon.svg"
+}
