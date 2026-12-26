@@ -306,5 +306,12 @@
     "name": "YC Markdown 编辑器",
     "description": "在插件笔记目录中编辑 Markdown，支持悬浮目录、代码高亮、Mermaid 图表预览、保存冲突检测和选区 AI 改写。",
     "author": "lijinhai255"
+  },
+  {
+    "id": "yc-toolbox-community",
+    "repo": "lijinhai255/ccgui-plugin-yc-toolbox",
+    "name": "工具箱",
+    "description": "飞书转 Markdown、UI 审查与自定义工具，支持通过 Codex 添加快捷工具。",
+    "author": "lijinhai255"
   }
 ]
