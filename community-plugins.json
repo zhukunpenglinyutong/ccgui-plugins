@@ -224,6 +224,13 @@
     "author": "mai-ming"
   },
   {
+    "id": "session-file-review",
+    "repo": "Guardian-J/ccgui-plugin-session-file-review",
+    "name": "会话改动审查",
+    "description": "按会话逐次记录 AI 改动过的文件：右侧面板按工作区/会话归档，点击文件名弹窗查看每一次编辑的 diff 与新内容预览；只记录，不暂存、不回滚。",
+    "author": "Guardian-J"
+  },
+  {
     "id": "session-notes",
     "repo": "wszbest68-gif/ccgui-plugin-session-notes",
     "name": "会话便签",
@@ -236,6 +243,13 @@
     "name": "工作区对话跑马灯",
     "description": "左侧面板工作区各对话运行中时，为正在工作的对话列表项添加渐变旋转、闪灭呼吸、炽热烈焰等多种光效边框，支持设置面板自由切换与实时预览。",
     "author": "zsw118-sw"
+  },
+  {
+    "id": "sidebar-cascade",
+    "repo": "a-zou666/ccgui-plugin-sidebar-cascade",
+    "name": "侧栏层叠卡片 / Sidebar Cascade",
+    "description": "为工作区会话添加卡片边框、选中与焦点标记，以及轻量展开动效。 / Session cards with selection, focus and subtle disclosure motion.",
+    "author": "a-zou666"
   },
   {
     "id": "slash-palette",
@@ -262,7 +276,7 @@
     "id": "translation",
     "repo": "huochairener/ccgui-plugin-translation",
     "name": "轻译",
-    "description": "选中文字右键翻译、状态栏自动翻译，以及模型回复旁的单条翻译。支持 Bing、Google 和自定义 AI。",
+    "description": "选中文字右键翻译、状态栏自动翻译，以及模型回复旁的单条翻译。支持 Bing、Google、百度、阿里云、有道和自定义 AI。",
     "author": "huochairener"
   },
   {
@@ -285,6 +299,13 @@
     "name": "WSL 管理器",
     "description": "WSL 发行版管理器:本机诊断与设默认、引擎探针、远程宿主(密码/key)、WSL 工作区登记、发行版内文件面板,claude/codex/omp 会话列表与历史回放。",
     "author": "chenxiangning"
+  },
+  {
+    "id": "yc-md-community",
+    "repo": "lijinhai255/ccgui-plugin-yc-md-editor",
+    "name": "YC Markdown 编辑器",
+    "description": "在插件笔记目录中编辑 Markdown，支持悬浮目录、代码高亮、Mermaid 图表预览、保存冲突检测和选区 AI 改写。",
+    "author": "lijinhai255"
   },
   {
     "id": "yc-toolbox-community",

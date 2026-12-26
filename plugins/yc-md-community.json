@@ -1,0 +1,27 @@
+{
+  "id": "yc-md-community",
+  "repo": "lijinhai255/ccgui-plugin-yc-md-editor",
+  "tier": "js",
+  "version": "0.4.9",
+  "minAppVersion": "1.3.1",
+  "sdkVersion": "^0.3.28",
+  "permissions": [
+    "ui:center-tab",
+    "plugin.storage",
+    "storage",
+    "workspace.metadata.read",
+    "ui:command",
+    "ui:file-link-menu",
+    "ui:sidebar-entry",
+    "ui:settings-section",
+    "agent",
+    "events",
+    "host:session",
+    "composer:draft"
+  ],
+  "sha256": {
+    "manifest.json": "27d4cea4538168843954eae304f35d12af240bb08b7ff2ca08474a6af8f6a946",
+    "main.js": "483b1a488c34efede7ba22f0c34c9574d7e182aec09bd1f567553a7104b9f570",
+    "styles.css": "29593a354618b2d82c7f352956847ce1156978999275b67f2c2c8c3054a47e30"
+  }
+}
