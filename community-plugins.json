@@ -299,5 +299,12 @@
     "name": "WSL 管理器",
     "description": "WSL 发行版管理器:本机诊断与设默认、引擎探针、远程宿主(密码/key)、WSL 工作区登记、发行版内文件面板,claude/codex/omp 会话列表与历史回放。",
     "author": "chenxiangning"
+  },
+  {
+    "id": "yc-md-community",
+    "repo": "lijinhai255/ccgui-plugin-yc-md-editor",
+    "name": "YC Markdown 编辑器",
+    "description": "在插件笔记目录中编辑 Markdown，支持悬浮目录、代码高亮、Mermaid 图表预览、保存冲突检测和选区 AI 改写。",
+    "author": "lijinhai255"
   }
 ]
