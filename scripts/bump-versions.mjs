@@ -10,7 +10,7 @@
  *   拒绝自动合并转人工（这是既定的审核入口，不是例外路径）；
  * - 安全预检（黑名单/体积/manifest 一致性/tier 漂移）在此先跑一遍，不合格
  *   的版本直接跳过不开 PR（注定过不了 CI 的 PR 没有审计价值，只有噪音）；
- * - 幂等：同分支 PR 已存在则跳过，cron 反复跑不产生重复 PR。
+ * - 幂等：本仓同版本分支已有登记 PR（含已关闭）则跳过，新版本使用新分支。
  *
  * 用法：node scripts/bump-versions.mjs [--dry-run] [--only <id>]
  * 环境：GH_TOKEN（gh CLI 用；--dry-run 不需要 git/gh）
@@ -233,6 +233,13 @@ async function planPlugin(id, old) {
   return { id, action: "bump", from: old.version, to: tag, entry, notes, added, removed };
 }
 
+/** 按本仓的完整版本分支查询，避免同名 fork 分支或其他目标分支干扰登记。 */
+export function findBumpPR(branch, execute = run) {
+  const endpoint = `repos/{owner}/{repo}/pulls?state=all&base=main&head={owner}:${branch}&per_page=1`;
+  const [pr] = JSON.parse(execute("gh", ["api", endpoint]));
+  return pr;
+}
+
 async function main() {
   const argv = process.argv.slice(2);
   const dryRun = argv.includes("--dry-run");
@@ -264,15 +271,16 @@ async function main() {
     for (const n of p.notes ?? []) console.log(`   注：${n}`);
   }
   if (dryRun) {
-    console.log(`\n[dry-run] 计划开 ${bumps.length} 个版本登记 PR`);
+    console.log(`\n[dry-run] ${bumps.length} 个候选更新，未查询已有登记 PR`);
     return;
   }
 
+  let created = 0;
   for (const p of bumps) {
     const branch = `bump/${p.id}-${p.to}`;
-    const existing = run("gh", ["pr", "list", "--head", branch, "--state", "open", "--json", "number", "--jq", "length"]);
-    if (existing !== "0") {
-      console.log(`⏭ ${p.id}: 分支 ${branch} 已有打开的 PR，跳过`);
+    const existing = findBumpPR(branch);
+    if (existing) {
+      console.log(`⏭ ${p.id}: 分支 ${branch} 已有登记 PR #${existing.number}（${existing.state}），跳过`);
       continue;
     }
     const permLines = [
@@ -302,9 +310,11 @@ async function main() {
     run("git", ["push", "-u", "origin", branch, "--force-with-lease"]);
     run("gh", ["pr", "create", "--title", `chore: ${p.id} ${p.from} → ${p.to}`, "--body", body, "--head", branch]);
     run("git", ["checkout", "-"]);
+    created++;
     console.log(`✅ ${p.id}: PR 已创建（${branch}）`);
   }
-  console.log(`\n完成：${bumps.length} 个版本登记，${plans.filter((p) => p.action === "skip").length} 个跳过`);
+  const skipped = plans.filter((p) => p.action !== "none").length - created;
+  console.log(`\n完成：${created} 个版本登记，${skipped} 个跳过`);
 }
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);

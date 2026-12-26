@@ -9,7 +9,7 @@ import {
   validateCommunityList,
   validateEntry,
 } from "./validate.mjs";
-import { buildBumpedEntry } from "./bump-versions.mjs";
+import { buildBumpedEntry, findBumpPR } from "./bump-versions.mjs";
 
 // Behavioral inputs mirrored from plugin-sdk/spec/permissions.json (SDK 0.3.23).
 // Exercise the real registration/bump validators, not a second implementation.
@@ -187,6 +187,33 @@ test("current registry entries retain schema validity", () => {
     validateEntry(value, file, errors, warnings);
   }
   assert.deepEqual(errors, []);
+});
+
+test("bump lookup includes closed PRs and drafts on the exact local version branch", () => {
+  const branch = "bump/git-workbench-0.3.0";
+  for (const pr of [{ number: 158, state: "closed" }, { number: 158, state: "open", draft: true }]) {
+    const found = findBumpPR(branch, (cmd, [op, endpoint]) => {
+      assert.equal(cmd, "gh");
+      assert.equal(op, "api");
+      const [path, query] = endpoint.split("?");
+      assert.equal(path, "repos/{owner}/{repo}/pulls");
+      const params = new URLSearchParams(query);
+      assert.equal(params.get("state"), "all");
+      assert.equal(params.get("base"), "main");
+      assert.equal(params.get("head"), `{owner}:${branch}`);
+      return JSON.stringify([pr]);
+    });
+    assert.deepEqual(found, pr);
+  }
+});
+
+test("bump lookup lets a newer version through only after a successful empty lookup", () => {
+  const branch = "bump/git-workbench-0.3.1";
+  assert.equal(findBumpPR(branch, (_, [, endpoint]) => {
+    assert.equal(new URLSearchParams(endpoint.split("?")[1]).get("head"), `{owner}:${branch}`);
+    return "[]";
+  }), undefined);
+  assert.throws(() => findBumpPR(branch, () => { throw new Error("GitHub unavailable"); }), /GitHub unavailable/);
 });
 
 test("bump preflight accepts CCB permissions and produces a valid registration", async (t) => {
