@@ -126,6 +126,13 @@
     "author": "zhukunpenglinyutong"
   },
   {
+    "id": "light-effects",
+    "repo": "yujunwei-china/ccgui-plugin-light-effects",
+    "name": "灯光特效",
+    "description": "统一侧边栏会话项、顶部页签（整块包裹）与聊天输入框的运行光效，内置 8 种模式可调速度与粗细；任务完成未读时显示绿色呼吸边框。",
+    "author": "yujunwei-china"
+  },
+  {
     "id": "local-memory",
     "repo": "libo-zhou/ccgui-plugin-local-memory",
     "name": "长期记忆",
