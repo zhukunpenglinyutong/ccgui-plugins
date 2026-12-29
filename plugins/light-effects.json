@@ -2,7 +2,7 @@
   "id": "light-effects",
   "repo": "yujunwei-china/ccgui-plugin-light-effects",
   "tier": "js",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.0.0",
   "permissions": [
     "storage",
@@ -10,7 +10,7 @@
   ],
   "sha256": {
     "main.js": "7a7cd08f77c42a2985297ee30de9d1347cef020578f9374eca035d5545de81fb",
-    "manifest.json": "acae808cc18b58b8f51f83f40b554b10ebb3cf648d9b538fe38a7cc78768ef68",
-    "styles.css": "60ab1d57df7087507fe4682e82d21e09b5a85615113257772af556d915898d82"
+    "manifest.json": "1efc35eaa215b58e84298ea8a9d42f04d52508627dfa316e44f48dcbc1996b3d",
+    "styles.css": "a342cbace321b8a0e7aa4d49bfbce23ffddd5e653a84eca392cbaebbd66057d3"
   }
 }
