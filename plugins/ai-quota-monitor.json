@@ -2,8 +2,8 @@
   "id": "ai-quota-monitor",
   "repo": "libo-zhou/ccgui-plugin-ai-quota-monitor",
   "tier": "js",
-  "version": "0.7.6",
-  "updatedAt": "2026-12-19T15:07:57Z",
+  "version": "0.8.0",
+  "updatedAt": "2026-12-28T02:07:37Z",
   "minAppVersion": "1.2.1",
   "sdkVersion": "^0.3.25",
   "permissions": [
@@ -23,12 +23,13 @@
     "network:api.z.ai:443",
     "network:api.kimi.com:443",
     "network:models.dev:443",
+    "usage.read",
     "limits.read"
   ],
   "sha256": {
-    "manifest.json": "def5c6cc10312c2ff9ab08f026801968c650eadd729b9689d859f3cd05df4b71",
-    "main.js": "fb2e235c0f2cd6f4ddeab2cd88780d56526b4da944f76bb9e59024ea5bc595ca",
-    "usage-scanner.cjs": "76cf1bf5fe66bf0ee76f5f5052c500e2a29c936d36a2e5e7c622e3c2d80a99a3",
+    "manifest.json": "73824c9514999b6816b379810224805638d6ccf8aafeb36b03c3191474c59779",
+    "main.js": "fce6e0732a8f66f11eb04e8bb0a2058debcb709ab8680a1d046db82bb46936b8",
+    "usage-scanner.cjs": "1d0a34095087902e19338c6787cd7d5f9e6dc07ea65938b16544d5f5c4cfdd4a",
     "styles.css": "c51ad16664b25634b56d9e29b42dfd5f311bee93c91d592633e3ac2076867ecf"
   },
   "screenshots": [
