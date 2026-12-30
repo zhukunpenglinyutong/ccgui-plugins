@@ -313,5 +313,12 @@
     "name": "工具箱",
     "description": "飞书转 Markdown、UI 审查与自定义工具，支持通过 Codex 添加快捷工具。",
     "author": "lijinhai255"
+  },
+  {
+    "id": "zhihu-moyu",
+    "repo": "GeoHoong/ccgui-plugin-zhihu-moyu",
+    "name": "带薪知乎",
+    "description": "右下角「工作笔记」悬浮球，刷知乎推荐、搜回答文章、读全文看评论与图片；Cookie 仅本次会话、匿名可刷推荐，非官方。",
+    "author": "GeoHoong"
   }
 ]
