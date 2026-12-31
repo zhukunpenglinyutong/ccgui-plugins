@@ -2,8 +2,8 @@
   "id": "model-quota",
   "repo": "BobbyBian97/ccgui-plugin-model-quota",
   "tier": "js",
-  "version": "0.2.3",
-  "updatedAt": "2026-12-28T03:28:56Z",
+  "version": "0.2.4",
+  "updatedAt": "2026-12-31T02:01:07Z",
   "minAppVersion": "1.1.9",
   "sdkVersion": ">=0.3.24",
   "permissions": [
@@ -17,7 +17,7 @@
     "network:opencode.ai"
   ],
   "sha256": {
-    "manifest.json": "ace4550d0af41f1c3133fca87a99786c21e52e5798e8b960429ab0afd5d48d51",
-    "main.js": "ef1eea6035eae0f758e6cfee020f81b79b5f186af7c3b2c5b52985b952601ec3"
+    "manifest.json": "c6635389052e9bc3a7b5c8009ae8c6dfeedb897a1ef97b9cb522df829401e292",
+    "main.js": "0de520f1654586830a958b878a5e859c4f57907e712b47127f8fd4fbf9e5b004"
   }
 }
